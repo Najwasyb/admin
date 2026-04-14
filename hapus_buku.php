@@ -1,0 +1,7 @@
+<?php
+$id = $_GET['id'];
+include '../koneksi.php';
+$query = "DELETE FROM buku WHERE id_buku='$id'";
+$data = mysqli_query($koneksi, "DELETE FROM buku WHERE id_buku='$id'");
+header("Location:?halaman=data_buku");
+?>
